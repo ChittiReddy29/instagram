@@ -1,0 +1,107 @@
+.page-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af, #515bd4);
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  width: 350px;
+  background: #000;
+  padding: 40px 40px 20px;
+  border-radius: 12px;
+  text-align: center;
+  margin-bottom: 10px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.logo {
+  font-family: 'Billabong', cursive;
+  font-size: 48px;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.input {
+  width: 100%;
+  margin: 6px 0;
+  padding: 12px;
+  border: 1px solid #333;
+  border-radius: 5px;
+  font-size: 14px;
+  background: #121212;
+  color: #fff;
+}
+
+.btn {
+  width: 100%;
+  padding: 10px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 6px;
+  background: #0095f6;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #007acc;
+}
+
+.forgot {
+  display: block;
+  margin-top: 15px;
+  font-size: 13px;
+  color: #0095f6;
+  text-decoration: none;
+}
+
+.forgot:hover {
+  text-decoration: underline;
+}
+
+.message {
+  margin-top: 15px;
+  color: #ff3b3b;
+  font-size: 14px;
+}
+
+.card-signup {
+  padding: 20px;
+  color: #fff;
+  font-size: 14px;
+}
+
+.signup-link {
+  color: #0095f6;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.signup-link:hover {
+  text-decoration: underline;
+}
+
+.store-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.store-badge {
+  padding: 10px 15px;
+  background: #000;
+  color: #fff;
+  font-size: 12px;
+  border: 1px solid #333;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.store-badge:hover {
+  background: #111;
+}

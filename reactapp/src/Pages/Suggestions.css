@@ -1,0 +1,131 @@
+/* .suggestions {
+  background: white;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+  padding: 15px;
+}
+
+.suggestions h3 {
+  font-size: 14px;
+  color: gray;
+  margin-bottom: 15px;
+}
+
+.suggestion {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.suggestion-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.suggestion-username {
+  flex: 1;
+  margin-left: 10px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.follow-btn {
+  background: none;
+  border: none;
+  color: #0095f6;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.follow-btn:hover {
+  color: #006db3;
+} */
+
+.suggestions {
+  background: #fff;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 350px;
+  font-family: 'Inter', sans-serif;
+}
+
+.suggestions-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.suggestions-header h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #262626;
+}
+
+.suggestions-header .see-all {
+  font-size: 13px;
+  font-weight: 500;
+  color: #0095f6;
+  cursor: pointer;
+}
+
+.suggestion {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  padding: 8px;
+  border-radius: 10px;
+  transition: background 0.2s ease;
+}
+
+.suggestion:hover {
+  background: #f9f9f9;
+}
+
+.suggestion-img {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 12px;
+  border: 2px solid #eee;
+}
+
+.suggestion-info {
+  flex-grow: 1;
+}
+
+.suggestion-username {
+  font-size: 14px;
+  font-weight: 600;
+  color: #262626;
+  margin: 0;
+}
+
+.suggestion-sub {
+  font-size: 12px;
+  color: #8e8e8e;
+}
+
+.follow-btn {
+  background: transparent;
+  border: none;
+  color: #0095f6;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.follow-btn:hover {
+  color: #0077cc;
+}
+
+.follow-btn.following {
+  color: #262626;
+  cursor: default;
+}
